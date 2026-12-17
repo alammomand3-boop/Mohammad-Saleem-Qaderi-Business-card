@@ -34,8 +34,8 @@
       box-shadow: 0 5px 25px rgba(20, 45, 55, .12);
     }
     .header {
-      height: 353px;
-      padding: 77px 24px 45px;
+      min-height: 353px;
+      padding: 48px 24px 35px;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -67,6 +67,13 @@
       margin: 12px 0 0;
       color: rgba(255,255,255,.93);
       font-size: 21px;
+      line-height: 1.35;
+      font-weight: 400;
+    }
+    .company {
+      margin: 12px 0 0;
+      color: rgba(255,255,255,.93);
+      font-size: 16px;
       line-height: 1.35;
       font-weight: 400;
     }
@@ -135,24 +142,21 @@
       <div class="avatar" aria-hidden="true">MS</div>
       <h1>Mohammad Saleem Qaderi</h1>
       <p class="designation">TM</p>
+      <p class="company">Bharat Parenterals Limited</p>
     </header>
-
     <section class="details" aria-label="Contact details">
       <div class="field">
         <span class="field-label">Mobile</span>
         <a class="field-value" href="tel:+93700948807">+93 700 948 807</a>
       </div>
-
       <div class="field">
         <span class="field-label">Office Mobile</span>
         <a class="field-value" href="tel:+93700003612">+93 700 003 612</a>
       </div>
-
       <div class="field">
         <span class="field-label">Email</span>
         <a class="field-value" href="mailto:saleemqaderi308@gmail.com">saleemqaderi308@gmail.com</a>
       </div>
-
       <div class="field">
         <span class="field-label">Office Address</span>
         <span class="field-value address">New Shahid Limited<br>
@@ -160,7 +164,6 @@
           3rd Floor, Shah Zaman Watt<br>
           Kandahar, Afghanistan</span>
       </div>
-
       <nav class="actions" aria-label="Contact actions">
         <a class="button call" href="tel:+93700003612">Call Now</a>
         <a class="button whatsapp" href="https://wa.me/93700948807" target="_blank" rel="noopener">WhatsApp</a>
